@@ -1,4 +1,5 @@
-* Active reconnaissance - actively searching for points of entry and interacting with target network
+# Active reconnaissance
+* Actively searching for points of entry and interacting with target network
   * Finding live hosts with pinging (icmp) or network scans (tcp/udp)
   * Finding open ports
   * Can determine potential firewall rules and IDS practices based on scan tool outputs (for example if all your pings are blocked, you know they may be blocking ICMP on their firewall (idk))
