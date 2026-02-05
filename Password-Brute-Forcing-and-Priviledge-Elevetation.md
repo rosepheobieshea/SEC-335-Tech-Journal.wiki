@@ -20,3 +20,6 @@ For this next part we are going to assume our target user is pretty dumb and use
 <img width="863" height="127" alt="{65AB9953-E6B2-4265-B97A-9E8C875205C8}" src="https://github.com/user-attachments/assets/31526a7e-5192-47c0-8f5c-2197614854b8" /> \
 We can pass this smaller list of potential passwords into hydra and test which one may work. As you can see from the screenshot we found the correct one and can now ssh in. \
 Once in we can follow the guide at [this](https://drive.google.com/file/d/1rL563a9SiLq6sJI33svS3hU2GoTGaoh4/view?usp=sharing) link to create our root priviliges account and do as we please.
+
+# Reflection
+This lab was super cool, and I didn't have any major issues with it. I did some research on how HTTP Shellshock attacks work, but I would definitely like to look into it farther in the future. I have a pretty good high-level understanding of it, but I'm still not super confident about the certain details. Similarly, I want to do some research on how we were able to create a new root account and how that exploit worked on the back-end. 
