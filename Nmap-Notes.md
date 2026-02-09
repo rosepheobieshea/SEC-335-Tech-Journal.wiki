@@ -11,3 +11,7 @@
 `-sV` - Enables version detection on ports. 
 
 `-A` - Enables several options including OS detection, version detection, script scanning, and traceroute.
+
+`-sU` - Enables UDP scan
+
+`-sS` - Enable TCP SYN scan (default TCP scan)
