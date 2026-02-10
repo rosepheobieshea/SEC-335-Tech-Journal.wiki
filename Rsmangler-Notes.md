@@ -7,6 +7,7 @@ Rsmangler is a tool that takes an existing wordlist and modifies it's entries to
 `-m` - Specify minimum word length \
 `-f` - Input file word list. Make sure each individual word is on a new line. \
 `-o` - Output file \
+* Note: make sure your input file has a blank line at the end of the file
 * Note: rsmangler doesn't come with a built-in man page, use `--help` instead
 
 # Example Usage
