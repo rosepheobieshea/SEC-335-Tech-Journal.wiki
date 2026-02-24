@@ -6,6 +6,7 @@ Is a website crawling program which creates custom word lists based on the conte
 `-w` - Write to an output file \
 `-v` - Verbose mode \
 `-c` - Show count for each word found
+`-n` - No words
 
 # Example usage
 `cewl -d 5 -v http://10.0.5.21/ -w output.txt`
