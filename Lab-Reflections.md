@@ -1,0 +1,9 @@
+# Week 7
+Compromising Pippin's account took a good while for me and definitely required a lot of hard thinking. Following the lab document's advice I first started off with running an nmap scan against the target to detect any services and their versions. Luckily I found that both ssh and http were both open and running, as well as a wide-open ftp server. I immediately dug into the ftp server and discovered that it provided open access to what appeared to be the base directory for some CMS application. Visiting the website hosted by the target confirmed this suspicion. Needless to say, this is a breathtakingly stupid thing to do - allowing open access to the root of your web server. Using my access I uploaded a small php webshell to the `upload` directory which allowed me to execute commands on the system from the webserver. I also used my ftp access to pull a few interesting looking files from the server, including a file called `LocalSettings.php`. This file contained the root password for the mysql database the CMS used in plain text. Given the very poor security practices I had seen before, I assumed that whoever set this box up was likely to recycle passwords. I used my webshell to list out the contents of `/etc/passwd` and found a named user. I then was able to use that account to ssh into the machine with the password I had uncovered. From there it was trivial to gain root access as the user had sudo privileges. \
+To summarize the mistakes the security mistakes the system administrator made neatly:
+* Hosting a publicly accesible ftp server
+* Allowing that ftp server access to the CMS directory
+* Storing passwords in plain-text, rather than in an separate protected environmental variable file.
+* Re-using passwords between services and administrator accounts
+* Allowing password authentication for SSH
+* Not enabling mod_security for Apache, which would have prevented me from listing the contents of `/etc/passwd`
