@@ -20,8 +20,7 @@ HashCat is an advanced hash cracking tool (or password *recovery* tool as they c
 `-o` - Output file \
 `-a` - Attack mode, specifiys which method to use when atempting to crack passwords. Most relvant options include: 
 * 0 - Dictionary attack, uses pre-defined wordlist to crack passwords
-* 3 - Brute force attack
-More information can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat)
+* 3 - Brute force attack. More information can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat) \
 `-O` - Optimized kernel mode. Speeds things up for certain types of attacks.
 ## Example usage:
 <img width="597" height="47" alt="image" src="https://github.com/user-attachments/assets/15b16fbf-2f76-49ae-8ec6-43974f64c09c" />
