@@ -7,3 +7,6 @@ To summarize the mistakes the security mistakes the system administrator made ne
 * Re-using passwords between services and administrator accounts
 * Allowing password authentication for SSH
 * Not enabling mod_security for Apache, which would have prevented me from listing the contents of `/etc/passwd`
+
+# Week 10 Nancurunir Exploit
+The Nancurunir lab was relatively easy as it required only the use of tools and techniques we had already practiced with in previous labs. I found it most difficult to know where to go next after each step. After clearing each challenge it was hard for me to immediately know what to do next without specific instruction. If I hadn't been told to I definitely wouldn't have known what to do to re-initiate an interactive shell once I had elevated to the sudo account. I think it would have also taken me a while to find the password in the database accessible on the web server. In the future, I think I need to work on traversing databases more efficiently. For a review of what the system administrator could have done differently, please refer to the report submitted with the assignment.
