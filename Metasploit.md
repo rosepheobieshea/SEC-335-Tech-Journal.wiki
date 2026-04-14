@@ -10,9 +10,9 @@ Metasploit is a framework and database of know cracks for a wide array of system
 <img width="446" height="522" alt="image" src="https://github.com/user-attachments/assets/e0c0cc6f-2720-4549-a219-8d950be0624f" /> \
 I'll set the values with the following syntax (some example values redacted): 
 ```shell
-PASSWORD = <target pw>
-RHOSTS = 10.0.5.28
-USERNAME = gandalf
+set PASSWORD = <target pw>
+set RHOSTS = 10.0.5.28
+set USERNAME = gandalf
 ```
 * ```exploit``` - Runs the exploit
   *  From this point, options will depend on exploit used. Type "?" for help.
